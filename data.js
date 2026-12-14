@@ -378,7 +378,7 @@ ELP.RES = [
   {t:'The Grammar Map', d:'Fourteen stations with lessons and 112 practice items.', u:'grammar-map.html', b:'g68 g912', k:'Lessons'},
   {t:'The Writing Studio', d:'Eight writing lessons taught at the board.', u:'writing-studio.html', b:'g68 g912', k:'Lessons'},
   {t:'Write About It', d:'Five lessons that walk from talk to paragraph.', u:'write-about-it.html', b:'g68 g912', k:'Lessons'},
-  {t:'The ELPA21 Coach', d:'Every ELPA21 task type from kindergarten to grade 12, 132 in all: a strategy, a worked model and practice for each.', u:'https://radan55.github.io/stormresources/elpa21-coach/', b:'k2 g35 g68 g912 t', k:'Coach'},
+  {t:'The ELPA21 Coach', d:'Every ELPA21 task type from kindergarten to grade 12, 132 in all: a strategy, a worked model and practice for each.', u:'./elpa21-coach/', b:'k2 g35 g68 g912 t', k:'Coach'},
   {t:'ELPA21 Listening & Speaking Studio', d:'48 listening items and 8 speaking tasks for grades 6 and up.', u:'listening-speaking-studio.html', b:'g68 g912', k:'Practice'},
   {t:'Six Southern Pies: an ELPA21 Task Set', d:'One infographic run through every task type in all four domains.', u:'six-pies-elpa21.html', b:'g68 g912 t', k:'Task set'},
   {t:'ELPA21 Listening Practice · Set 2', d:'51 listening items with synthesized voices.', u:'elpa21-listening-2/', b:'g68 g912', k:'Interactive'},

@@ -2,7 +2,7 @@
 const E = window.ELP;
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const href = u => /^https?:/.test(u) ? u : E.HUB + u;
+const href = u => /^(https?:|\.\/)/.test(u) ? u : E.HUB + u; // ./ = a folder in this site
 const ORDER = ['k2','g35','g68','g912'];
 const DOMAINS = ['word','listen','read','speak','write'];
 
